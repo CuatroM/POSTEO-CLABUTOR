@@ -310,12 +310,17 @@ def main():
             except Exception as ex:  # noqa: BLE001
                 print(f"  {sitio}: error {ex}")
                 continue
-            print(f"  {sitio}: {len(r)} resultados")
+            con_st = [x for x in r if x.get("is_in_stock")]
+            con_img = [x for x in r if x.get("images")]
+            ambos = [x for x in con_st if x.get("images")]
+            print(f"  {sitio}: {len(r)} resultados | con stock {len(con_st)} | con foto {len(con_img)} | stock+foto {len(ambos)}")
+            for x in con_st[:6]:
+                print(f"    st: {x.get('sku') or '?'} | {x.get('name')} | imgs {len(x.get('images') or [])}")
             for prod in [x for x in r if x.get("images")][:20]:
                 print(f"    - {prod.get('sku') or '?'} | {prod.get('name')} | imgs {len(prod.get('images') or [])}"
                       f" | stock {prod.get('is_in_stock')} | {(prod.get('prices') or {}).get('price')}")
             res += r
-        for prod in res[:10]:
+        for prod in [x for x in res if x.get('is_in_stock', True)][:10]:
             imgs = prod.get("images") or []
             sku_p = (prod.get("sku") or "").strip()
             if not imgs or not sku_p:
