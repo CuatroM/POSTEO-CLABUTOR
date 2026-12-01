@@ -77,7 +77,7 @@ def placa_producto(g, sku, nombre, antes, precio, titulo, envio):
     gratis = (f'<div style="display:inline-block;background:{NEGRO};color:#fff;font-family:Titular;font-weight:900;font-size:24px;'
               f'letter-spacing:2px;padding:10px 16px;margin-top:12px">ENVÍO GRATIS POR TRANSPORTE CREDEFIN</div>') if envio else ""
     return g.MARCA_PRODUCTO + f'''
-<div class="pildora"><i></i>PARA REGALAR</div>
+<div class="pildora"><i></i>IDEAL PARA NAVIDAD</div>
 <h1 style="font-size:100px;margin-top:22px;white-space:nowrap">{titulo}</h1>
 {caja_regalo(foto, 520)}
 <div style="font-family:Titular;font-weight:900;font-size:38px;line-height:1.05;margin-top:22px">{g.e(nombre)}</div>
