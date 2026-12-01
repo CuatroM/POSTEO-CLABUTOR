@@ -4,7 +4,7 @@ Fotos de producto con stock en clabutor.com.ar (autoperforantes Tel, tacos Fisch
 Bulones, tuercas, arandelas, varillas roscadas, tarugos y anclajes: están en la web con stock pero sin foto ->
 fotos genéricas de Wikimedia Commons con licencia libre (dominio público / CC0):
 BULON-1 "Hex head bolt", TUERCA-1 "Nut-hardware", ARANDELA-2 "Belleville washer with rubber back",
-VARILLA-1 "Stud bolt 1", TARUGO-4 "S-Plug 8mm", TARUGO-1 "Металлический дюбель и дюбель-гвоздь" (CC0)."""
+TARUGO-4 "S-Plug 8mm", TARUGO-1 "Металлический дюбель и дюбель-гвоздь" (CC0)."""
 
 import importlib.util
 from pathlib import Path
@@ -76,7 +76,7 @@ def placas(g):
     h3 = rubro("METALÚRGICAS", "Para metalúrgicas<br><em>y herrerías</em>",
                "<b>Bulones, tuercas, arandelas y varillas roscadas</b> para estructuras, portones y montajes.",
                [foto("BULON-1.jpg", "Bulones"), foto("TUERCA-1.jpg", "Tuercas"),
-                foto("ARANDELA-2.jpg", "Arandelas", "70% 60%"), foto("VARILLA-1.jpg", "Varillas roscadas")], tam=80, alto=780)
+                foto("ARANDELA-2.jpg", "Arandelas", "70% 60%"), foto("VARILLA-ROSCADA.png", "Varillas roscadas")], tam=80, alto=780)
     h4 = rubro("CONSTRUCCIÓN", "Para constructoras<br><em>e instaladores</em>",
                "<b>Anclajes y fijaciones</b> para obras, estructuras, cielorrasos e instalaciones.",
                [foto("TARUGO-1.jpg", "Anclajes"), prod("104070010", "Tacos Fischer SX 10"),
