@@ -34,6 +34,30 @@ def norm(s):
 def encontrar(sku, consulta):
     if consulta.strip().lower() == "drive":     # "SKU | drive" = buscar directo en Drive
         return encontrar_drive(sku)
+    if consulta.strip().lower().startswith("commons:"):   # "SKU | commons:término" = Wikimedia Commons, solo CC0 / dominio público
+        termino = consulta.split(":", 1)[1].strip()
+        api = "https://commons.wikimedia.org/w/api.php"
+        r = requests.get(api, headers=UA, timeout=40, params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 40,
+            "gsrsearch": f"{termino} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600}).json()
+        paginas = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 0))
+        n = 0
+        for pg in paginas:
+            ii = (pg.get("imageinfo") or [{}])[0]
+            lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+            libre = re.search(r"cc0|public domain|dominio p", lic, re.I)
+            print(f"    commons: {pg.get('title')} | {lic}{'' if libre else ' (descartada)'}")
+            if not libre or n >= 4:
+                continue
+            n += 1
+            url = ii.get("thumburl") or ii.get("url")
+            try:
+                img = requests.get(url, headers=UA, timeout=60); img.raise_for_status()
+                (PRODUCTOS / f"{sku}-{n}.jpg").write_bytes(img.content)
+                print(f"  OK {sku}-{n}.jpg <- {pg.get('title')} ({lic})")
+            except Exception as ex:  # noqa: BLE001
+                print(f"  error {ex}")
+        return None
     if consulta.strip().lower().startswith("http"):   # "SKU | https://..." = foto de internet, directa
         url = consulta.strip()
         if not re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I):   # página de producto: su og:image

@@ -1,15 +1,9 @@
-BUSCAR | tornillo madera
-BUSCAR | aglomerado
-BUSCAR | tarugo
-BUSCAR | taco
-BUSCAR | fischer
-BUSCAR | bulon
-BUSCAR | tuerca
-BUSCAR | arandela
-BUSCAR | varilla roscada
-BUSCAR | anclaje
-BUSCAR | tirafondo
-BUSCAR | autoperforante
-BUSCAR | tel
-BUSCAR | spit
-BUSCAR | brocas
+BULON | commons:hex bolt
+BULON2 | commons:bolts zinc
+TUERCA | commons:hex nuts
+ARANDELA | commons:washers metal
+VARILLA | commons:threaded rod
+TARUGO | commons:wall plug
+ANCLAJE | commons:expansion anchor bolt
+TIRAFONDO | commons:lag screw
+TORNILLO | commons:wood screws
