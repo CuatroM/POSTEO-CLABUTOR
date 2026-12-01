@@ -1,9 +1,6 @@
-BULON | commons:hex bolt
-BULON2 | commons:bolts zinc
-TUERCA | commons:hex nuts
-ARANDELA | commons:washers metal
-VARILLA | commons:threaded rod
-TARUGO | commons:wall plug
-ANCLAJE | commons:expansion anchor bolt
-TIRAFONDO | commons:lag screw
-TORNILLO | commons:wood screws
+ARANDELA | commons:plain washer
+VARILLA | commons:stud bolt
+TORNILLO | commons:wood screw
+TIRAFONDO | commons:lag bolt
+ANCLAJE | commons:anchor bolt concrete
+TUERCA | commons:hex nut steel

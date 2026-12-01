@@ -9,6 +9,7 @@ pedido.txt: un SKU por línea; opcionalmente "SKU | texto de búsqueda" para cua
 el buscador no encuentra el código.
 """
 import re
+import time
 import sys
 from pathlib import Path
 
@@ -39,7 +40,7 @@ def encontrar(sku, consulta):
         api = "https://commons.wikimedia.org/w/api.php"
         r = requests.get(api, headers=UA, timeout=40, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 40,
-            "gsrsearch": f"{termino} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600}).json()
+            "gsrsearch": f"{termino} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1280}).json()
         paginas = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 0))
         n = 0
         for pg in paginas:
@@ -51,6 +52,7 @@ def encontrar(sku, consulta):
                 continue
             n += 1
             url = ii.get("thumburl") or ii.get("url")
+            time.sleep(4)
             try:
                 img = requests.get(url, headers=UA, timeout=60); img.raise_for_status()
                 (PRODUCTOS / f"{sku}-{n}.jpg").write_bytes(img.content)
