@@ -1,155 +1,400 @@
-BUSCAR tornillo madera:
-  femacba: 1 links
-    F https://www.femacba.com.ar/herramientas-manuales/destornilladores-rucci | Destornilladores Rucci | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR aglomerado:
-  femacba: 0 links
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR tarugo:
-  femacba: 0 links
-  https://clabutor.com.ar: 3 resultados | con stock 3 | con foto 0 | stock+foto 0
-    st: 10503387 | TARUGO HIPERFIX 10 X 85MM BOLSA X50U. | imgs 0
-    st: 10503389 | TARUGO HIPERFIX 10 X 125MM BOLSA X50U. | imgs 0
-    st: 10503388 | TARUGO HIPERFIX 10 X 105MM BOLSA X50U. | imgs 0
-BUSCAR taco:
-  femacba: 0 links
-  https://clabutor.com.ar: 48 resultados | con stock 48 | con foto 5 | stock+foto 5
-    st: 104070008 | Taco de Expansión SX 8&#215;40 800 Unidades Fischer | imgs 4
-    st: 104070006 | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer | imgs 3
-    st: 104070005 | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer | imgs 8
-    st: 104070012 | Taco de Expansión SX 12&#215;60 300 Unidades Fischer | imgs 4
-    st: 104070010 | Taco de Expansión SX 10&#215;50 400 Unidades Fischer | imgs 4
-    st: 10408658 | TACO UNIVERSAL S/ARAN.UX 8 | imgs 0
-    - 104070008 | Taco de Expansión SX 8&#215;40 800 Unidades Fischer | imgs 4 | stock True | 130
-    - 104070006 | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer | imgs 3 | stock True | 72
-    - 104070005 | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer | imgs 8 | stock True | 44
-    - 104070012 | Taco de Expansión SX 12&#215;60 300 Unidades Fischer | imgs 4 | stock True | 310
-    - 104070010 | Taco de Expansión SX 10&#215;50 400 Unidades Fischer | imgs 4 | stock True | 187
-  OK 104070008.jpg | Taco de Expansión SX 8&#215;40 800 Unidades Fischer
-  OK 104070006.jpg | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer
-  OK 104070005.jpg | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer
-  OK 104070012.jpg | Taco de Expansión SX 12&#215;60 300 Unidades Fischer
-  OK 104070010.jpg | Taco de Expansión SX 10&#215;50 400 Unidades Fischer
-BUSCAR fischer:
-  femacba: 0 links
-  https://clabutor.com.ar: 5 resultados | con stock 5 | con foto 5 | stock+foto 5
-    st: 104070008 | Taco de Expansión SX 8&#215;40 800 Unidades Fischer | imgs 4
-    st: 104070006 | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer | imgs 3
-    st: 104070005 | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer | imgs 8
-    st: 104070012 | Taco de Expansión SX 12&#215;60 300 Unidades Fischer | imgs 4
-    st: 104070010 | Taco de Expansión SX 10&#215;50 400 Unidades Fischer | imgs 4
-    - 104070008 | Taco de Expansión SX 8&#215;40 800 Unidades Fischer | imgs 4 | stock True | 130
-    - 104070006 | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer | imgs 3 | stock True | 72
-    - 104070005 | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer | imgs 8 | stock True | 44
-    - 104070012 | Taco de Expansión SX 12&#215;60 300 Unidades Fischer | imgs 4 | stock True | 310
-    - 104070010 | Taco de Expansión SX 10&#215;50 400 Unidades Fischer | imgs 4 | stock True | 187
-  OK 104070008.jpg | Taco de Expansión SX 8&#215;40 800 Unidades Fischer
-  OK 104070006.jpg | Taco de Expansión SX 6&#215;30 1800 Unidades Fischer
-  OK 104070005.jpg | Taco de Expansión SX 5&#215;25 1000 Unidades Fischer
-  OK 104070012.jpg | Taco de Expansión SX 12&#215;60 300 Unidades Fischer
-  OK 104070010.jpg | Taco de Expansión SX 10&#215;50 400 Unidades Fischer
-BUSCAR bulon:
-  femacba: 0 links
-  https://clabutor.com.ar: 50 resultados | con stock 49 | con foto 0 | stock+foto 0
-    st: 01225200NF | BULON HEXAGONAL G5-UNF(12 HILOS)1X8 | imgs 0
-    st: 01414035 | BULON HEXAGONAL 8.8 MA 14-2,00X35 | imgs 0
-    st: 01412100 | BULON HEXAGONAL 8.8 MA 12-1,75X100 | imgs 0
-    st: 01414045 | BULON HEXAGONAL 8.8 MA 14-2,00X45 | imgs 0
-    st: 01414040 | BULON HEXAGONAL 8.8 MA 14-2,00X40 | imgs 0
-    st: 01414030 | BULON HEXAGONAL 8.8 MA 14-2,00X30 | imgs 0
-BUSCAR tuerca:
-  femacba: 0 links
-  https://clabutor.com.ar: 50 resultados | con stock 50 | con foto 0 | stock+foto 0
-    st: 02232025 | TUERCA AUTOFRENANTE ALTA UNF 1&#8243; | imgs 0
-    st: 02232022 | TUERCA AUTOFRENANTE ALTA UNF 7/8 | imgs 0
-    st: 02219112 | TUERCA AUTOFRENANTE BAJA MC 12MM | imgs 0
-    st: 02219018 | TUERCA AUTOFRENANTE BAJA MB 18MM | imgs 0
-    st: 02219016 | TUERCA AUTOFRENANTE BAJA MB 16MM | imgs 0
-    st: 02219014 | TUERCA AUTOFRENANTE BAJA MB 14MM | imgs 0
-BUSCAR arandela:
-  femacba: 0 links
-  https://clabutor.com.ar: 50 resultados | con stock 50 | con foto 0 | stock+foto 0
-    st: 00009020 | ARANDELA GROWER NATURAL 20MM | imgs 0
-    st: 00009018 | ARANDELA GROWER NATURAL 18MM | imgs 0
-    st: 00009016 | ARANDELA GROWER NATURAL 16MM | imgs 0
-    st: 00009014 | ARANDELA GROWER NATURAL 14MM | imgs 0
-    st: 00009012 | ARANDELA GROWER NATURAL 12MM | imgs 0
-    st: 00009010 | ARANDELA GROWER NATURAL 10MM | imgs 0
-BUSCAR varilla roscada:
-  femacba: 0 links
-  https://clabutor.com.ar: 50 resultados | con stock 50 | con foto 0 | stock+foto 0
-    st: 07245050 | VARILLA ROSCADA H° NATURAL 2&#8243; | imgs 0
-    st: 07232004 | VARILLA ROSCADA H° NATURAL 5/32 | imgs 0
-    st: 07224005 | VARILLA ROSCADA H° NATURAL 3/16 | imgs 0
-    st: 07220006 | VARILLA ROSCADA H° NATURAL 1/4 | imgs 0
-    st: 07218008 | VARILLA ROSCADA H° NATURAL 5/16 | imgs 0
-    st: 07216010 | VARILLA ROSCADA H° NATURAL 3/8 | imgs 0
-BUSCAR anclaje:
-  femacba: 0 links
-  https://clabutor.com.ar: 11 resultados | con stock 11 | con foto 0 | stock+foto 0
-    st: 63510090 | ANCLAJE DE EXPANSION MR 10X90 | imgs 0
-    st: 63300012 | BROCA EXPANSION ANCLAJE METALICO IM 1/2 | imgs 0
-    st: 63300008 | BROCA EXPANSION ANCLAJE METALICO IM 5/16 | imgs 0
-    st: 63300006 | BROCA EXPANSION ANCLAJE METALICO IM 1/4 | imgs 0
-    st: 104541441 | PISTOLA P/ANCLAJE QUIMICO KPM3 ROBUSTA | imgs 0
-    st: 63300012 | ANCLAJE METÁLICO 1/2 | imgs 0
-BUSCAR tirafondo:
-  femacba: 0 links
-  https://clabutor.com.ar: 50 resultados | con stock 50 | con foto 0 | stock+foto 0
-    st: 01810175 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X7 | imgs 0
-    st: 01810150 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X6 | imgs 0
-    st: 01810140 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X5.1/2 | imgs 0
-    st: 01810125 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X5 | imgs 0
-    st: 01810110 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X4.1/2 | imgs 0
-    st: 01810100 | TIRAFONDO HEXAGONAL ZINCADO 3/8 X4 | imgs 0
-BUSCAR autoperforante:
-  femacba: 0 links
-  https://clabutor.com.ar: 49 resultados | con stock 49 | con foto 9 | stock+foto 9
-    st: 23710038BU | AUTOPERFORANTE FIJ.MECHA 10X1.1/2 | imgs 0
-    st: H75092 | AUTOPERFORANTE P/CONCRETO 7,5X92 | imgs 0
-    st: 55808025 | AUTOPERFORANTE FREZADA MECHA 8X1&#8243; | imgs 0
-    st: 52606025 | AUTOPERFORANTE FIJ.MECHA 6X1&#8243; | imgs 0
-    st: 50008038CB | AUTOPERFORANTE FLANGE MECHA 8X1.1/2 | imgs 0
-    st: 56714064 | AUTOPERFORANTE FZA.MECHA ALAS 14X2.1/2 | imgs 0
-    - 14706025TEL | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 10000 Unidades | imgs 6 | stock True | 24
-    - 14706025TELEST | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 900 Unidades | imgs 10 | stock True | 26
-    - 14614050 | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T2 14X2&#8243; CAJAx1000 &#8211; TEL | imgs 5 | stock True | 215
-    - 14610019T1 | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T1 10X3/4&#8243; CAJAx4000 &#8211; TEL | imgs 5 | stock True | 40
-    - 14614050PC | Autoperforante Tel Madera P17 14&#215;2&#8243; x 1000 Unidades | imgs 6 | stock True | 280
-    - 15108032TELEST | Autoperforante Tel Alas 8&#215;1.1/4&#8243; Caja x 400 Unidades | imgs 8 | stock True | 74
-    - 14108014EST | Autoperforante Tel Dry Punta Mecha 8&#215;9/16&#8243; Caja x 800 Unidades | imgs 8 | stock True | 45
-    - 14108012TEL | Autoperforante Tel Dry Punta Mecha 8&#215;1/2&#8243; Caja x 10000 Unidades | imgs 7 | stock True | 38
-    - 14110025TELEST | Autoperforante Tel Dry Punta Mecha 10&#215;1&#8243; Caja x 400 Unidades | imgs 7 | stock True | 115
-BUSCAR tel:
-  femacba: 0 links
-  https://clabutor.com.ar: 30 resultados | con stock 30 | con foto 11 | stock+foto 11
-    st: AIOBOT05 | Gato Hidráulico Botella 5t Driven | imgs 10
-    st: 5797 | Lápiz con Imán Telescópico Bremen | imgs 6
-    st: BC05 | CRIQUE BOTELLA C/TOPE REGISTRABLE 5TN. | imgs 0
-    st: TEL04108025 | TORNILLO ATERRAJADOR FIJADORA 8X1 CAJA 7000 | imgs 0
-    st: TEL04106038 | TORNILLO ATERRAJADOR FIJADORA 6X1.1/2 CAJA 6000 | imgs 0
-    st: 14706025TEL | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 10000 Unidades | imgs 6
-    - AIOBOT05 | Gato Hidráulico Botella 5t Driven | imgs 10 | stock True | 84742
-    - 5797 | Lápiz con Imán Telescópico Bremen | imgs 6 | stock True | 14863
-    - 14706025TEL | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 10000 Unidades | imgs 6 | stock True | 24
-    - 14706025TELEST | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 900 Unidades | imgs 10 | stock True | 26
-    - 14614050 | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T2 14X2&#8243; CAJAx1000 &#8211; TEL | imgs 5 | stock True | 215
-    - 14610019T1 | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T1 10X3/4&#8243; CAJAx4000 &#8211; TEL | imgs 5 | stock True | 40
-    - 14614050PC | Autoperforante Tel Madera P17 14&#215;2&#8243; x 1000 Unidades | imgs 6 | stock True | 280
-    - 15108032TELEST | Autoperforante Tel Alas 8&#215;1.1/4&#8243; Caja x 400 Unidades | imgs 8 | stock True | 74
-    - 14108014EST | Autoperforante Tel Dry Punta Mecha 8&#215;9/16&#8243; Caja x 800 Unidades | imgs 8 | stock True | 45
-    - 14108012TEL | Autoperforante Tel Dry Punta Mecha 8&#215;1/2&#8243; Caja x 10000 Unidades | imgs 7 | stock True | 38
-    - 14110025TELEST | Autoperforante Tel Dry Punta Mecha 10&#215;1&#8243; Caja x 400 Unidades | imgs 7 | stock True | 115
-  OK AIOBOT05.jpg | Gato Hidráulico Botella 5t Driven
-  OK 5797.jpg | Lápiz con Imán Telescópico Bremen
-  OK 14706025TEL.jpg | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 10000 Unidades
-  OK 14706025TELEST.jpg | Autoperforante Tel Dry Punta Aguja 6&#215;1&#8243; Caja x 900 Unidades
-  OK 14614050.jpg | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T2 14X2&#8243; CAJAx1000 &#8211; TEL
-  OK 14610019T1.jpg | AUTOPERFORANTE HEXAGONAL PUNTA MECHA T1 10X3/4&#8243; CAJAx4000 &#8211; TEL
-BUSCAR spit:
-  femacba: 0 links
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR brocas:
-  femacba: 0 links
-  https://clabutor.com.ar: 1 resultados | con stock 1 | con foto 0 | stock+foto 0
-    st: A1900119B | JUEGO BROCAS 1/1,5/2/2,5/3/3,5HASTA 10 | imgs 0
+BULON:
+    commons: File:Lag bolt screw - Din 571 (edited).png | CC BY 3.0 (descartada)
+    commons: File:Late 1900s zinc plated M12 8 G hex head machine bolt and nut by ESKA GmbH Automotive Germany view 1.jpg | CC BY 4.0 (descartada)
+    commons: File:Late 1900s zinc plated M12 8 G hex head machine bolt and nut by ESKA GmbH Automotive Germany view 2.jpg | CC BY 4.0 (descartada)
+    commons: File:Tire-fond cropped.JPG | CC BY-SA 2.5 (descartada)
+    commons: File:Lag screws aka lag bolts 001.png | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screws aka lag bolts 002.png | CC BY-SA 3.0 (descartada)
+    commons: File:Fetter-thread lag screw with full point.jpg | CC BY 4.0 (descartada)
+    commons: File:Lag screw (03).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (04).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (02).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (05).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (01).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (07).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Hex head bolt.tif | Public domain
+  OK BULON-1.jpg <- File:Hex head bolt.tif (Public domain)
+    commons: File:Bolt (rendered dwg model).jpg | CC0
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/3/36/Bolt_%28rendered_dwg_model%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Lag screw (06).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (03).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (06).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (05).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (02).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (01).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (04).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:BOLT SCREW UBT 198.JPG | CC BY 3.0 (descartada)
+    commons: File:Bolt nut.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:BOLT SCREW UBT 199.JPG | CC BY 3.0 (descartada)
+    commons: File:1990s BUFO M12 110 hex head bolt by Bulten AB Hallstahammar Sweden view 1.jpg | CC BY 4.0 (descartada)
+    commons: File:1990s BUFO M12 110 hex head bolt by Bulten AB Hallstahammar Sweden view 2.jpg | CC BY 4.0 (descartada)
+    commons: File:Bolt nut (retouch).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Screw Head - Hex External with round base.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Din 571.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Tire-fond.JPG | CC BY-SA 2.5 (descartada)
+    commons: File:Sechskantschrauben -- 2020 -- 3985-8.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:2011 Nova Bus LFS 8053 on the Q30 March 2023.jpg | CC BY 4.0 (descartada)
+    commons: File:2020 New Flyer XD60 6281 on the Q70 SBS November 2022.jpg | CC BY 4.0 (descartada)
+    commons: File:Schraube.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Percages et vis montee.JPG | Public domain
+  OK BULON-3.jpg <- File:Percages et vis montee.JPG (Public domain)
+    commons: File:1970s bright zinc plated metal bolts U6S 8.8 UNC by Göteborgs Bult and Nagelfabriks AB Sweden.jpg | CC BY 4.0 (descartada)
+    commons: File:Din 609.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Din 610.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Bolto ŝraŭbeciganta.jpg | CC BY-SA 3.0 (descartada)
+  NO ENCONTRADO
+BULON2:
+    commons: File:1970s bright zinc plated metal bolts U6S 8.8 UNC by Göteborgs Bult and Nagelfabriks AB Sweden.jpg | CC BY 4.0 (descartada)
+    commons: File:Late 1900s zinc plated M12 8 G hex head machine bolt and nut by ESKA GmbH Automotive Germany view 1.jpg | CC BY 4.0 (descartada)
+    commons: File:Late 1900s zinc plated M12 8 G hex head machine bolt and nut by ESKA GmbH Automotive Germany view 2.jpg | CC BY 4.0 (descartada)
+    commons: File:Lag screws aka lag bolts 002.png | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screws aka lag bolts 001.png | CC BY-SA 3.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 4.jpg | CC BY 2.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 1.jpg | CC BY 2.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 3.jpg | CC BY 2.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 6.jpg | CC BY 2.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 2.jpg | CC BY 2.0 (descartada)
+    commons: File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 5.jpg | CC BY 2.0 (descartada)
+    commons: File:202334022 Curatorial Collection Image (55181952889).jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/64/202334022_Curatorial_Collection_Image_%2855181952889%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Mine tunnel (Orphan Girl Mine, Butte, Montana, USA) 3.jpg | CC BY 2.0 (descartada)
+    commons: File:Potato-Battery-5495.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:The South End - geograph.org.uk - 1095429.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:McElroy's Philadelphia city directory (1858) (14595647409).jpg | No restrictions (descartada)
+    commons: File:The Artizan (1861) (14781215352).jpg | No restrictions (descartada)
+    commons: File:The Street railway journal (1908) (14573490979).jpg | No restrictions (descartada)
+    commons: File:Factory and industrial management (1891) (14594697990).jpg | No restrictions (descartada)
+    commons: File:... Handy notes and queries (1887) (14596938540).jpg | No restrictions (descartada)
+    commons: File:Factory and industrial management (1891) (14594700830).jpg | No restrictions (descartada)
+    commons: File:The Science record; a compendium of scientific progress and discovery (1874) (14779148041).jpg | No restrictions (descartada)
+    commons: File:Bulletin (1915) (14761971866).jpg | No restrictions (descartada)
+    commons: File:New Bedford, Massachusetts - its history, industries, institutions, and attractions (1889) (14760611056).jpg | No restrictions (descartada)
+    commons: File:New Bedford, Massachusetts; its history, industries, institutions and attractions (1889) (14592765228).jpg | No restrictions (descartada)
+    commons: File:Beckert's seeds - garden flower and lawn (1912) (20359921625).jpg | No restrictions (descartada)
+    commons: File:Beckert's seeds - garden flower and lawn (1911) (20359905665).jpg | No restrictions (descartada)
+    commons: File:Autumn bulbs catalogue (15831909033).jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Autumn_bulbs_catalogue_%2815831909033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  NO ENCONTRADO
+TUERCA:
+    commons: File:Schrauben, Muttern und Unterlegscheiben -- 2020 -- 4150.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Groß und klein 003 2022 07 15.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Nut-hardware.jpg | Public domain
+  OK TUERCA-1.jpg <- File:Nut-hardware.jpg (Public domain)
+    commons: File:Bremerhaven, Brückenanlage zwischen Altem und Neuem Hafen, Detailansicht -- 2024 -- 2251 (bw).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Banff National Park (AB, Canada), Bankhead, Lower Bankhead -- 2022 -- 2221.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Duisburg, Landschaftspark Duisburg-Nord, Torpedowagen -- 2016 -- 1205.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Bremerhaven, Brückenanlage zwischen Altem und Neuem Hafen, Detailansicht -- 2024 -- 2251.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Missoula (MT, USA), Fort Missoula, Historical Museum, Willamette Locomotive No 7 -- 2022 -- 2373.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Schrauben, Muttern und Unterlegscheiben -- 2020 -- 4150 (bw).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:ARFISA 14.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Spielfiguren mit Schraube, Titel "Beschränkt" -- 2020 -- 3851-7.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Shop window decoration with large bolt and nut, and model of mechanical workbench with "iron man".jpg | CC BY 4.0 (descartada)
+    commons: File:Dülmen, Heilig-Kreuz-Kirche, Dachboden -- 2018 -- 1382 (Instaheiligkreuz).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Large machine screw with diameter 45 mm and ca. 16 cm length, together with standard size hammer.jpg | CC0
+  OK TUERCA-2.jpg <- File:Large machine screw with diameter 45 mm and ca. 16 cm length, together with standard size hammer.jpg (CC0)
+    commons: File:Hex nut.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Münster, Skulptur "Überfrau" -- 2020 -- 3339.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Münster, Skulptur -Überfrau- -- 2017 -- 6126.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Collared eye nut.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Biocut2030NutFittedToMicrometerSpindle.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Blacksmith Nigeria Photo08.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Nutter Hardware at the Kingsdale Shopping Center.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Biocut2030NutWithSetscrew.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Large machine screw, length 16 cm, thread diameter 45 mm, in German shop window.jpg | CC BY 4.0 (descartada)
+    commons: File:Počítačová ilustrace šroubová matice, vytvořeno v programu Zoner Callisto 5.png | CC BY-SA 4.0 (descartada)
+    commons: File:Screenshot of Nuts and bolts from MCAD in OpenSCAD.png | CC BY-SA 4.0 (descartada)
+    commons: File:Frederik Cornelius posing.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Junker Jumo 205 (detail) (2564272964).jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Hex-nut.png | Public domain
+  OK TUERCA-3.jpg <- File:Hex-nut.png (Public domain)
+    commons: File:CompBalanceRJJ PD.jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/6a/CompBalanceRJJ_PD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:1990s BUFO M12 110 hex head bolt by Bulten AB Hallstahammar Sweden view 1.jpg | CC BY 4.0 (descartada)
+    commons: File:Tools in use.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:1990s BUFO M12 110 hex head bolt by Bulten AB Hallstahammar Sweden view 2.jpg | CC BY 4.0 (descartada)
+    commons: File:Nuts (51154705136).jpg | CC BY 2.0 (descartada)
+    commons: File:Serrated hex flange nut.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Scaffold Base Plate.jpg | CC0
+    commons: File:Hex nut drawing.png | Public domain
+    commons: File:Mid 1990s sample chain of assorted nuts and other fasteners by Sukosim Schrozberg Germany.jpg | CC BY 4.0 (descartada)
+    commons: File:Bolt nut.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Bolts and Nuts.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Well nut.jpg | CC BY-SA 4.0 (descartada)
+  NO ENCONTRADO
+ARANDELA:
+    commons: File:Many washers of different sizes.png | CC BY-SA 4.0 (descartada)
+    commons: File:Bolt, Plain washer and Spring lock washer.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Washer (PSF).png | Public domain
+  OK ARANDELA-1.jpg <- File:Washer (PSF).png (Public domain)
+    commons: File:Schrauben, Muttern und Unterlegscheiben -- 2020 -- 4150.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Plain washer1.jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Plain_washer1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Bolts,Nuts & Washers.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Yellow equipment of the window washers is waiting in the night for the next working day; free photo Amsterdam city, Fons Heijnsbroek 2008.tif | CC0
+  OK ARANDELA-3.jpg <- File:Yellow equipment of the window washers is waiting in the night for the next working day; free photo Amsterdam city, Fons Heijnsbroek 2008.tif (CC0)
+    commons: File:Screws wood-no nut-yes washers-yes.png | CC BY-SA 4.0 (descartada)
+    commons: File:Rubber washer.jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/a/aa/Rubber_washer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:PikiWiki Israel 60537 metal washer.jpg | CC BY 2.5 (descartada)
+    commons: File:Catalog 13- Carrier air washers and humidifiers- applied to public office and industrial buildings, with notes on humidity (1913) (14775905921).jpg | No restrictions (descartada)
+    commons: File:Made vice for washer cutting.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Water spray.jpg | Public domain
+    commons: File:ノルトロックワッシャー機構図.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:SONDERBEILAGSCHEIBE.jpg | Copyrighted free use (descartada)
+    commons: File:Rondelle 07.jpg | Public domain
+    commons: File:Rondelle 03.jpg | Public domain
+    commons: File:Non-preload bolt assembly (EN 15048).png | CC BY-SA 4.0 (descartada)
+    commons: File:ARFISA 33.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 32.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 29.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 11.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 34.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 30.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:ARFISA 31.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Din 433.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Unterlegscheiben, Mini-Skyline -- 2020 -- 3875.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Unterlegscheiben dolo280.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Comparison metal-detecting find vs drawing of pin-washer. Copyright Alan Wilkins. (FindID 424395).jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Several split whasers.jpg | Public domain
+    commons: File:Bolt, Nut, and Washer MET 126417.jpg | CC0
+    commons: File:Metal-Plastic Quarter-Inch Phone Socket Matching Aria TD-1 Platinum Drive Pedal.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Schrauben, Muttern und Unterlegscheiben -- 2020 -- 4150 (bw).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Aria TD-1 Platinum Drive - Broken Plastic Washer on OUT Socket.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Plain washer.jpeg | CC BY-SA 3.0 (descartada)
+    commons: File:Industries of War - Metals - Steel - Republic Steel Company - Tipple and Washer Sayreton Mine. Republic Iron and Steel Company, Birmingham, Alabama - NARA - 45487788.jpg | Public domain
+    commons: File:Industries of War - Metals - Steel - Republic Steel Company - Tipple and Washer , Warner Coal Mine, Republic Iron and Steel Company, Birmingham, Alabama doing war work - NARA - 45487792.jpg | Public domain
+    commons: File:1970s box of zinc plated steel washers manufactured by Bulten Kanthal AB Sweden.jpg | CC BY 4.0 (descartada)
+    commons: File:UPPER LEVEL OF WASH HOUSE SHOWING SHEET METAL CHUTES FROM JIG WASHER - Kaymoor Coal Mine, South side of New River, upstream of New River Gorge Bridge, Fayetteville, Fayette HAER WVA,10-FAY.V, 2-26.tif | Public domain
+    commons: File:Lexis Pressure Washing.jpg | CC BY-SA 3.0 (descartada)
+  NO ENCONTRADO
+VARILLA:
+    commons: File:Threaded rods of different sizes.png | CC BY-SA 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152717.jpg | CC BY 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152727.jpg | CC BY 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152641.jpg | CC BY 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152622.jpg | CC BY 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152703.jpg | CC BY 4.0 (descartada)
+    commons: File:Baumchirurgie Klosterpark Weende 20231219 152609.jpg | CC BY 4.0 (descartada)
+    commons: File:Screw thread Závit M16.jpg | Public domain
+  OK VARILLA-1.jpg <- File:Screw thread Závit M16.jpg (Public domain)
+    commons: File:Close up on threaded rod.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Gewindestangenschere Makita.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Magnets recovered from used computer hard drives find new life in an electric motor. (49773902177).jpg | CC BY 2.0 (descartada)
+    commons: File:8 pyramid test unexp side in progress.JPG | CC BY 3.0 (descartada)
+    commons: File:München, Abstandshalter bei Straßenbahnschienen, 1.jpeg | CC BY-SA 4.0 (descartada)
+    commons: File:Unterlegscheiben dolo280.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Кріплення шинопроводу за допомогою металевого профілю.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Brynek stud water tower 2019.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Kilcullen Castlemartin Stud Entrance BW JD.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Stud bolt 1.jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Stud_bolt_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Stud farm2.jpg | CC0
+  OK VARILLA-3.jpg <- File:Stud farm2.jpg (CC0)
+    commons: File:Irish National Stud, Co. Kildare (506974) (30019600022).jpg | CC BY 2.0 (descartada)
+    commons: File:Magic Stud Finder.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Stud farm1.jpg | CC0
+  OK VARILLA-4.jpg <- File:Stud farm1.jpg (CC0)
+    commons: File:Post-medieval stud fastener, Cuff or collar stud (FindID 654532).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506964) (29975384546).jpg | CC BY 2.0 (descartada)
+    commons: File:CFS stud cross section.jpg | Public domain
+    commons: File:Irish National Stud, Co. Kildare (506948) (29832146942).jpg | CC BY 2.0 (descartada)
+    commons: File:Casa Stud Palacios.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Poonawalla stud farm.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506945) (29893094045).jpg | CC BY 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506952) (29875764301).jpg | CC BY 2.0 (descartada)
+    commons: File:An RF 3D Imaging Stud Finder.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Stud Muffins.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506953) (29332424403).jpg | CC BY 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506955) (29890907291).jpg | CC BY 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506960) (29374410573).jpg | CC BY 2.0 (descartada)
+    commons: File:Stud finder with moving magnet.gif | CC BY-SA 3.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506963) (29715396660).jpg | CC BY 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506949) (29318879224).jpg | CC BY 2.0 (descartada)
+    commons: File:Irish National Stud, Co. Kildare (506951) (29875764681).jpg | CC BY 2.0 (descartada)
+    commons: File:Casa Stud de Palacios.jpg | CC BY-SA 4.0 (descartada)
+  NO ENCONTRADO
+TARUGO:
+    commons: File:Dülmen, Kirchspiel, ehem. Munitionslager Visbeck, Bunker -- 2020 -- 8365.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Old concrete wall.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Fischer Universaldübel UX 10 aus Biowerkstoff-8365.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Tasselli wall plug.jpg | CC BY-SA 2.5 (descartada)
+    commons: File:Duebel mit Gewebeeinlage Schraegansicht.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Металлический дюбель и дюбель-гвоздь.JPG | CC0
+  OK TARUGO-1.jpg <- File:Металлический дюбель и дюбель-гвоздь.JPG (CC0)
+    commons: File:Wall plug drawing 1911 .jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Wall_plug_drawing_1911_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Wall plug patent 1911.jpg | Public domain
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Wall_plug_patent_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Feldkirch-Landesgericht (Court)-wodden wall plug-01ASD.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Duebel Nagelduebel IMGP0889.jpg | FAL (descartada)
+    commons: File:Circa 1980 Fischer S6 nylon expansion plugs 50106 made in Germany.jpg | CC BY 4.0 (descartada)
+    commons: File:Wall plugs plastic.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:S-Plug 8mm.jpg | Public domain
+  OK TARUGO-4.jpg <- File:S-Plug 8mm.jpg (Public domain)
+    commons: File:Дюбель-гвоздь (дюбель и гвоздь).JPG | CC0
+    commons: File:White wall starter plate.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Gipskartonduebel IMGP0872.jpg | FAL (descartada)
+    commons: File:Wall plugs plastic (cropped).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Dübel Rawlplug (24097520989).jpg | CC BY 2.0 (descartada)
+    commons: File:RAWLPLUGS, Handyman Amateur Mechanics outfit, Made in Great Britain, London, S.W.7.jpg | Public domain
+    commons: File:Dübel Etikette (1).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Generic Chinese wall power meter for Schuko plug (2).jpg | CC0
+    commons: File:Generic Chinese wall power meter for Schuko plug (1).jpg | CC0
+    commons: File:Generic Chinese wall power meter for Schuko plug (3).jpg | CC0
+    commons: File:Dübel Etikette (2).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Bunker 113 Bernbach (13).jpg | CC BY-SA 4.0 (descartada)
+    commons: File:A green plug socket on the wall - Ganton Street, London (4075921589).jpg | CC BY 2.0 (descartada)
+    commons: File:Анкер-клин.jpg | CC0
+    commons: File:Thorsman-plugg.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Payabolt JPG.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Duebel mit Gewebeeinlage Seitenansicht.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Wall Plugs Don't Work on Glass (55553007272).jpg | CC BY 4.0 (descartada)
+    commons: File:CheminéeShappe 03.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Duebel mit Gewebeeinlage Gesamtansicht.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Portable EV Charger Wallbox Unit with Red CEE Plug White Background EV WALL BOX EVWALLBOX.png | CC BY 2.5 (descartada)
+    commons: File:Duebel Gewebe.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Alter Schraubdübel in Ritterstrasse Marburg 2016-04-13.JPG | CC BY-SA 4.0 (descartada)
+    commons: File:Дюбели.JPG | CC0
+    commons: File:6er Spreizdübel1647.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Iron plugged into wall socket.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Betonová kotva (004).JPG | CC BY-SA 3.0 (descartada)
+  NO ENCONTRADO
+ANCLAJE:
+    commons: File:Expansion bolt cutaway.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Usain Bolt Olympics Celebration.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:A bolt on Levitation 29.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Climbing bolt and hanger.jpg | CC BY 2.0 (descartada)
+    commons: File:Climbing Bolt Quickdraw.jpg | CC BY 2.0 (descartada)
+    commons: File:Sport climbing bolt and hanger.jpg | CC BY 2.0 (descartada)
+    commons: File:Bohrhakenlasche mit Anker.jpg | Public domain
+  OK ANCLAJE-1.jpg <- File:Bohrhakenlasche mit Anker.jpg (Public domain)
+    commons: File:Nuts and Bolts sequence.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Usain Bolt at Brunel University.jpg | CC BY 2.0 (descartada)
+    commons: File:Bolt on a pump LR.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:File-00173.BA001--Pier no. 68-Expansion anchor bolts for fastening girts to sea wall---North River--New York City, NY -1909.12.31- (df3595bb-a26b-49e1-9c15-bd7ddfc282f3).jpg | Public domain
+  OK ANCLAJE-2.jpg <- File:File-00173.BA001--Pier no. 68-Expansion anchor bolts for fastening girts to sea wall---North River--New York City, NY -1909.12.31- (df3595bb-a26b-49e1-9c15-bd7ddfc282f3).jpg (Public domain)
+    commons: File:Bolt head on a pump LR.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Mosin bolt.JPG | Public domain
+  OK ANCLAJE-3.jpg <- File:Mosin bolt.JPG (Public domain)
+    commons: File:Tuska 20130628 - Bolt Thrower - 26.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Chevrolet Bolt EUV Citévu.jpg | Public domain
+  OK ANCLAJE-4.jpg <- File:Chevrolet Bolt EUV Citévu.jpg (Public domain)
+    commons: File:Usain Bolt and Perri.jpg | CC BY 2.0 (descartada)
+    commons: File:Mannlicher M93 bolt.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Bolt seals.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Bruce Bolt, seismologist, 1986.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:GEHA Bolt in gun.jpg | Public domain
+    commons: File:Usain Bolt 2011b.jpg | CC BY 2.0 (descartada)
+    commons: File:Bolt-with-nut.jpg | CC BY-SA 2.5 (descartada)
+    commons: File:Bolt (rendered dwg model).jpg | CC0
+    commons: File:Screw (bolt) 21A-J.PNG | CC BY 3.0 (descartada)
+    commons: File:Usain Bolt 2011.jpg | CC BY 2.0 (descartada)
+    commons: File:Usain Bolt portrait.jpg | CC BY 2.0 (descartada)
+    commons: File:Usain Bolt (9391722543).jpg | CC BY 2.0 (descartada)
+    commons: File:Usain Bolt Lightning pose.jpg | CC BY 2.0 (descartada)
+    commons: File:Usain Bolt (9391715151).jpg | CC BY 2.0 (descartada)
+    commons: File:Bolt molly.jpg | Public domain
+    commons: File:Usain Bolt (9391717499).jpg | CC BY 2.0 (descartada)
+    commons: File:Carriage Bolt (PSF).jpg | Public domain
+    commons: File:HKP Bolt Cutter.jpg | Public domain
+    commons: File:Bolt cutter.webp | CC0
+    commons: File:Klaas Bolt St. Bavo Haarlem 1990.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Bolt Cutter Bolzenschneider.jpg | CC0
+    commons: File:Usain Bolt (9394473832).jpg | CC BY 2.0 (descartada)
+    commons: File:Usain Bolt Osaka 07.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Bolt CMS logo.png | MIT (descartada)
+    commons: File:Usain Bolt (9391718393).jpg | CC BY 2.0 (descartada)
+  NO ENCONTRADO
+TIRAFONDO:
+    commons: File:Sechskantschrauben -- 2020 -- 3985-8.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:18-04-13-Schrauben-Schlüssel RRK3436.jpg | GFDL 1.2 (descartada)
+    commons: File:Lag bolt screw - Din 571 (edited).png | CC BY 3.0 (descartada)
+    commons: File:Fetter-thread lag screw with full point.jpg | CC BY 4.0 (descartada)
+    commons: File:Lag screw (06).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screws aka lag bolts 001.png | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (03).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (04).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (02).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (05).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (01).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw (07).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screws aka lag bolts 002.png | CC BY-SA 3.0 (descartada)
+    commons: File:18-03-16-Schrauben-M6x20 RRK3198.jpg | GFDL 1.2 (descartada)
+    commons: File:Lag screw Corrugated slate (03).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (06).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (05).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (02).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (01).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Lag screw Corrugated slate (04).jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Tire-fond cropped.JPG | CC BY-SA 2.5 (descartada)
+    commons: File:Black wood screw with flat Phillips head.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Screw (13919671223).jpg | CC BY 2.0 (descartada)
+    commons: File:Screw Head - 5-Notched with Inner Circle.jpg | CC0
+  error 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/15/Screw_Head_-_5-Notched_with_Inner_Circle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:BOLT SCREW UBT 198.JPG | CC BY 3.0 (descartada)
+    commons: File:Large machine screw, length 16 cm, thread diameter 45 mm, in German shop window.jpg | CC BY 4.0 (descartada)
+    commons: File:Large machine screw with diameter 45 mm and ca. 16 cm length, together with standard size hammer.jpg | CC0
+  OK TIRAFONDO-2.jpg <- File:Large machine screw with diameter 45 mm and ca. 16 cm length, together with standard size hammer.jpg (CC0)
+    commons: File:Removed anchorage screws.jpg | CC BY 4.0 (descartada)
+    commons: File:An old and rusted screw.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Robertson screw ad.jpg | Public domain
+  OK TIRAFONDO-3.jpg <- File:Robertson screw ad.jpg (Public domain)
+    commons: File:Screw Head - Textron.png | CC0
+  error 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Screw_Head_-_Textron.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Screw Head - Kinmar 2-Way.png | CC0
+    commons: File:Screw Head - Textron.jpg | CC0
+    commons: File:Screw Head - Kinmar Reusable-01.png | CC0
+    commons: File:Screw Head - 7-Node.jpg | CC0
+    commons: File:Screw Head - 6-Notched-01.jpg | CC0
+    commons: File:Screw Head - Kinmar Reusable.jpg | CC0
+    commons: File:Screw Head - Kinmar Reusable.png | CC0
+    commons: File:Screw jack structual drawing.png | CC BY-SA 4.0 (descartada)
+    commons: File:Screw Head - 7-Notched.jpg | CC0
+  NO ENCONTRADO
+TORNILLO:
+    commons: File:Screw for wood.JPG | CC BY-SA 2.5 (descartada)
+    commons: File:Wood screws.jpg | CC BY 3.0 (descartada)
+    commons: File:Black wood screw with flat Phillips head.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Early 1970s box of galvanized wood screws by Aktiebolaget Svensk Skruv Torup Sweden.jpg | CC BY 4.0 (descartada)
+    commons: File:Basic parameters of wood screws.png | CC0
+  error 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Basic_parameters_of_wood_screws.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:4 SPAX screws with partial and full thread.jpg | CC BY 3.0 (descartada)
+    commons: File:Drywall-screws-v1 (1).png | Public domain
+  error 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Drywall-screws-v1_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Wood screw.jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Screws (8079455340).jpg | CC BY 2.0 (descartada)
+    commons: File:SPAX screw with cross recess Z drive.jpg | CC BY 3.0 (descartada)
+    commons: File:Mirror Screws.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Screws wood-no nut-no washers-no.png | CC BY-SA 4.0 (descartada)
+    commons: File:Screws wood-no nut-yes washers-yes.png | CC BY-SA 4.0 (descartada)
+    commons: File:Screws wood-no nut-yes washers-no.png | CC BY-SA 4.0 (descartada)
+    commons: File:Screws wood-yes nut-no washers-no.png | CC BY-SA 4.0 (descartada)
+    commons: File:Holzschraube.jpg | CC BY 3.0 (descartada)
+    commons: File:Screw.agr.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Drywall screw.png | CC BY-SA 3.0 (descartada)
+    commons: File:IB Screwed.JPG | CC BY-SA 3.0 (descartada)
+    commons: File:Old screw (1489091870).jpg | CC BY-SA 2.0 (descartada)
+    commons: File:Screws.png | CC BY-SA 3.0 (descartada)
+    commons: File:Pozidriv-head screw.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Rusty Screws.JPG | CC BY-SA 4.0 (descartada)
+    commons: File:I M Screwed (55874786).jpeg | CC BY 3.0 (descartada)
+    commons: File:Comparing drill point diameter and length with screw.JPG | CC0
+  error 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Comparing_drill_point_diameter_and_length_with_screw.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:Big Screw (4887105815).jpg | CC BY 2.0 (descartada)
+    commons: File:Selbstschneidende Schraube mit Sechskantkopf kombiniert mit PH2 focus stack IMGP3818 smial wp.jpg | FAL (descartada)
+    commons: File:Comparing diameter of screw and drill point.JPG | CC0
+  error 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Comparing_diameter_of_screw_and_drill_point.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    commons: File:WoodDeck-9912.jpg | CC BY-SA 4.0 (descartada)
+    commons: File:Fetter-thread lag screw with full point.jpg | CC BY 4.0 (descartada)
+    commons: File:Doplechu.png | CC BY-SA 4.0 (descartada)
+    commons: File:Vite.gif | FAL (descartada)
+    commons: File:Pollmeier - BauBuche Furnierschichtholz.jpg | CC BY-SA 3.0 (descartada)
+    commons: File:Vitehd.gif | Public domain
+    commons: File:Дюбель-гвоздь (дюбель и гвоздь).JPG | CC0
+    commons: File:Части шурупа.jpg | CC0
+    commons: File:Место шурупа в иерархии крепёжных изделий.jpg | CC0
+    commons: File:Части шурупа.png | CC0
+    commons: File:Основные параметры шурупов.jpg | CC0
+    commons: File:Skruvar part4.jpg | CC BY-SA 3.0 (descartada)
+  NO ENCONTRADO
+Sin foto: BULON, BULON2, TUERCA, ARANDELA, VARILLA, TARUGO, ANCLAJE, TIRAFONDO, TORNILLO
