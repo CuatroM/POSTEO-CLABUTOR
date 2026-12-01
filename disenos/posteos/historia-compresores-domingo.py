@@ -1,6 +1,6 @@
 """Historias — Domingo para equiparte: compresores con precio especial (contenido tal cual MARKETING PRODUCTOS CONTENIDO).
 Portada informativa (con barras, compresor FEMA a correa 500 L 69370226) + 6 historias de producto (sin barras), un compresor por historia, con SKU.
-Compresores con stock en BaseLinker (INVENTARIO COMPLETO FEMA 2026 MATIAS, grupo 65271) al 22/11 y foto del Drive.
+Compresores con stock en BaseLinker (INVENTARIO COMPLETO FEMA 2026 MATIAS, grupo 65271) al 01/12 y foto del Drive.
 Precio = costo BaseLinker + 35 % (no lleva envío gratis: el contenido dice "Envíos a todo el país")."""
 
 ID = "historia-compresores-domingo"
@@ -14,17 +14,17 @@ MARGEN = 1.35
 
 # sku, nombre, característica, costo BaseLinker, título, uso
 PRODUCTOS = [
-    ("69370100", "Compresor DUCA Silen 3/4 HP 6 L", "Silencioso, cárter seco y 2 manómetros", 186700.8,
+    ("69370100", "Compresor DUCA Silen 3/4 HP 6 L", "Silencioso, cárter seco y 2 manómetros", 196152.53,
      "Silencioso<br><em>y portátil</em>", "Para el hogar y trabajos livianos."),
-    ("69370102", "Compresor DUCA Silen 3/4 HP 12 L", "Silencioso, cárter seco y acople rápido", 181927.2,
+    ("69370102", "Compresor DUCA Silen 3/4 HP 12 L", "Silencioso, cárter seco y acople rápido", 191137.26,
      "Silencioso,<br><em>con más aire</em>", "Para inflar, soplar y pintar."),
-    ("69370024", "Compresor DUCA W 3 HP 100 L", "2 cilindros en V, 360 L/min y 220 V", 378705.6,
+    ("69370024", "Compresor DUCA W 3 HP 100 L", "2 cilindros en V, 360 L/min y 220 V", 397877.57,
      "Aire para<br><em>tu taller</em>", "Para herramientas neumáticas y pintura."),
-    ("69370026", "Compresor DUCA PRO 3 HP 120 L", "Con manómetro, llave esférica y 220 V", 630115.2,
+    ("69370026", "Compresor DUCA PRO 3 HP 120 L", "Con manómetro, llave esférica y 220 V", 662014.78,
      "Más reserva<br><em>de aire</em>", "Para trabajar todo el día en el taller."),
-    ("69370221", "Compresor FEMA a correa 3 HP 280 L", "Monofásico, con manómetro y patas", 1003516.8,
+    ("69370221", "Compresor FEMA a correa 3 HP 280 L", "Monofásico, con manómetro y patas", 1054319.84,
      "Potencia<br><em>a correa</em>", "Para talleres grandes, sin conexión trifásica."),
-    ("69370052", "Compresor DUCA PRO 5,5 HP 330 L", "Trifásico 380 V, con manómetro", 1357470.4,
+    ("69370052", "Compresor DUCA PRO 5,5 HP 330 L", "Trifásico 380 V, con manómetro", 1426192.34,
      "Uso<br><em>profesional</em>", "Para la industria y el trabajo continuo."),
 ]
 
