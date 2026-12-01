@@ -1,7 +1,7 @@
 """Historias — Diciembre para equiparte: compresores con precio especial (contenido tal cual MARKETING PRODUCTOS CONTENIDO).
 Portada informativa (con barras, compresor FEMA a correa 500 L 69370226) + 6 historias de producto (sin barras), un compresor por historia, con SKU.
 Compresores con stock en BaseLinker (INVENTARIO COMPLETO FEMA 2026 MATIAS, grupo 65271) al 01/12 y foto del Drive.
-Precio = costo BaseLinker + 35 % (no lleva envío gratis: el contenido dice "Envíos a todo el país")."""
+Precio = costo BaseLinker + 35 %, redondeado hacia arriba a $500 (no lleva envío gratis: el contenido dice "Envíos a todo el país")."""
 
 ID = "historia-compresores-domingo"
 FORMATO = "historia"
@@ -51,7 +51,7 @@ def placa_producto(g, sku, nombre, rasgo, costo, titulo, uso):
   <div style="position:absolute;top:18px;left:0;color:{NEGRO};font-family:Titular;font-weight:700;font-size:24px;letter-spacing:2px">SKU {sku}</div></div>
 <div style="font-family:Titular;font-weight:900;font-size:44px;line-height:1.05;letter-spacing:-.5px;margin-top:10px">{nombre}</div>
 <div style="font-weight:600;font-size:28px;color:#555;margin-top:8px">{rasgo}</div>
-<div style="font-family:Titular;font-weight:900;font-size:130px;letter-spacing:-5px;line-height:1;color:{ROJO};margin-top:10px">{pesos(costo * MARGEN)}</div>
+<div style="font-family:Titular;font-weight:900;font-size:130px;letter-spacing:-5px;line-height:1;color:{ROJO};margin-top:10px">{pesos(g.precio_lista(costo, MARGEN - 1))}</div>
 '''
 
 

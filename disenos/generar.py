@@ -78,9 +78,20 @@ def svg_mapa(ancho, marcas):
 
 
 # ---------- Precios ----------
+def redondear(precio, paso=500):
+    """Regla: los precios se redondean hacia arriba al próximo múltiplo de $500 (ej. $843.315 -> $843.500)."""
+    import math
+    return int(math.ceil(round(precio) / paso) * paso)
+
+
+def precio_lista(costo, margen=0.35):
+    """Precio sin envío gratis: costo + 35 %, redondeado."""
+    return redondear(costo * (1 + margen))
+
+
 def precio_envio_gratis(costo, margen=0.35, envio_pct=0.10, envio_min=20000):
-    """Regla de precio para productos con envío gratis: costo + 35 % + envío (10 % del costo, mínimo $20.000)."""
-    return round(costo * (1 + margen) + max(costo * envio_pct, envio_min))
+    """Regla de precio para productos con envío gratis: costo + 35 % + envío (10 % del costo, mínimo $20.000), redondeado."""
+    return redondear(costo * (1 + margen) + max(costo * envio_pct, envio_min))
 
 
 # ---------- Piezas ----------

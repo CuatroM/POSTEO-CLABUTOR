@@ -55,3 +55,6 @@
 ## Envíos
 - "Envíos a todo el país" (sin envío gratis): se pone así, sin mencionar la empresa; el precio NO incluye envío (costo + 35 %).
 - Envío gratis a todo el país: siempre "por transporte Credefin"; el precio incluye el envío (costo + 35 % + 10 % del costo, mínimo $20.000).
+
+## Redondeo de precios
+- Desde el 01/12/2026 todos los precios se redondean hacia arriba al próximo múltiplo de $500 (ej. $843.315 -> $843.500). Usar `g.precio_lista()` / `g.precio_envio_gratis()`.
