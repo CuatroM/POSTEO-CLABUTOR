@@ -1,6 +1,3 @@
-ARANDELA | commons:plain washer
-VARILLA | commons:stud bolt
-TORNILLO | commons:wood screw
-TIRAFONDO | commons:lag bolt
-ANCLAJE | commons:anchor bolt concrete
-TUERCA | commons:hex nut steel
+BUSCAR | G1910KAR
+BUSCAR | ARC130
+BUSCAR | salkor
