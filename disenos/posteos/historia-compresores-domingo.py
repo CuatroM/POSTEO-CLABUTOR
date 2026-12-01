@@ -1,4 +1,4 @@
-"""Historias — Domingo para equiparte: compresores con precio especial (contenido tal cual MARKETING PRODUCTOS CONTENIDO).
+"""Historias — Diciembre para equiparte: compresores con precio especial (contenido tal cual MARKETING PRODUCTOS CONTENIDO).
 Portada informativa (con barras, compresor FEMA a correa 500 L 69370226) + 6 historias de producto (sin barras), un compresor por historia, con SKU.
 Compresores con stock en BaseLinker (INVENTARIO COMPLETO FEMA 2026 MATIAS, grupo 65271) al 01/12 y foto del Drive.
 Precio = costo BaseLinker + 35 % (no lleva envío gratis: el contenido dice "Envíos a todo el país")."""
@@ -57,8 +57,8 @@ def placa_producto(g, sku, nombre, rasgo, costo, titulo, uso):
 
 def placas(g):
     portada = f'''
-<div class="pildora"><i></i>DOMINGO</div>
-<h1 style="font-size:116px;margin-top:26px;white-space:nowrap">Domingo para<br><em>equiparte</em></h1>
+<div class="pildora"><i></i>AIRE COMPRIMIDO</div>
+<h1 style="font-size:104px;margin-top:26px;white-space:nowrap">Diciembre para<br><em>equiparte</em></h1>
 <p class="bajada" style="font-size:42px">Compresores con <b>precio especial.</b></p>
 <div style="height:560px;margin-top:20px;display:flex;align-items:center;justify-content:center">{foto("69370226", "max-width:100%;max-height:100%")}</div>
 <div style="position:absolute;left:0;right:0;bottom:0">
