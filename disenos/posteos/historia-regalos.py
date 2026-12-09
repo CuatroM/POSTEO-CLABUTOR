@@ -25,7 +25,7 @@ NEGRO = "#111111"
 # sku, nombre, precio antes (web) o None, costo FEMA o precio fijo, título, envío gratis
 PRODUCTOS = [
     ("G1910KAR", "Amoladora angular en kit 750 W Gamma", 211602, 85500, "Para el que<br><em>arregla todo</em>", False),
-    ("G3469ARA", "Soldadora inverter ARC130 Gamma", 451210, 97500, "Para el que<br><em>suelda en casa</em>", False),
+    ("G3469ARA", "Soldadora inverter ARC130 Gamma", 451210, 155000, "Para el que<br><em>suelda en casa</em>", False),
     ("601.IE.6200.7", "Soldadora inverter 220 A Salkor", 376490, 260000, "Para el<br><em>soldador pro</em>", False),
     ("69370216", "Compresor FEMA a correa 3 HP 180 L", None, ("costo", 760091.05), "Para el que<br><em>tiene taller</em>", True),
     ("69372106", "Desmalezadora Stiga SB 520 D 52 cc", None, ("costo", 313101.04), "Para el que<br><em>cuida el jardín</em>", True),
