@@ -26,7 +26,7 @@ def placas(g):
         f'<div style="display:flex;gap:22px;align-items:center;padding:26px 0;border-bottom:3px solid {NEGRO}">'
         f'<span style="width:18px;height:18px;background:{ROJO};flex:none"></span>'
         f'<span style="font-family:Titular;font-weight:700;font-size:38px;line-height:1.12">{t}</span></div>'
-        for t in ["Fijaciones, bulonería y herrajes<br>para cada trabajo.",
+        for t in ["Fijaciones y bulonería<br>para cada trabajo.",
                   "Herramientas para el taller, la obra,<br>el campo y el hogar.",
                   "Más de 10.000 productos<br>para tu próximo proyecto.",
                   "Envíos a todo el país."])

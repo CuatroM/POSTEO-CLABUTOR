@@ -58,3 +58,6 @@
 
 ## Redondeo de precios
 - Desde el 01/12/2026 todos los precios se redondean hacia arriba al próximo múltiplo de $500 (ej. $843.315 -> $843.500). Usar `g.precio_lista()` / `g.precio_envio_gratis()`.
+
+## Palabras prohibidas
+- "Herrajes": Clabutor NO vende herrajes. No usar la palabra en ninguna pieza ni copy, aunque venga en el contenido; si aparece, sacarla y avisar al cliente (preguntar antes de ponerla).
