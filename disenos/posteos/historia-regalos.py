@@ -1,7 +1,7 @@
 """Historias — Ofertas para regalar (diseño de regalo, solo con los productos de "Arrancó el CyberMonday").
 Portada informativa (con barras) + 5 historias de producto (sin barras), una por producto.
 Colores Clabutor (blanco, rojo y negro) con moño y cinta de regalo.
-Precios: Gamma y Salkor = precio de oferta fijado para el CyberMonday (tachado: precio actual en clabutor.com.ar al 01/12).
+Precios: Gamma y Salkor = precio de oferta fijado para el CyberMonday (sin precio tachado, pedido del 09/12).
 FEMA (compresor y Stiga) = costo BaseLinker al 01/12 + 35 % + envío (10 %, mín. $20.000), redondeado a $500,
 con envío gratis por transporte Credefin. Stock verificado al 01/12."""
 
@@ -24,9 +24,9 @@ NEGRO = "#111111"
 
 # sku, nombre, precio antes (web) o None, costo FEMA o precio fijo, título, envío gratis
 PRODUCTOS = [
-    ("G1910KAR", "Amoladora angular en kit 750 W Gamma", 211602, 90999, "Para el que<br><em>arregla todo</em>", False),
-    ("G3469ARA", "Soldadora inverter ARC130 Gamma", 451210, 155000, "Para el que<br><em>suelda en casa</em>", False),
-    ("601.IE.6200.7", "Soldadora inverter 220 A Salkor", 376490, 275999, "Para el<br><em>soldador pro</em>", False),
+    ("G1910KAR", "Amoladora angular en kit 750 W Gamma", None, 90999, "Para el que<br><em>arregla todo</em>", False),
+    ("G3469ARA", "Soldadora inverter ARC130 Gamma", None, 155000, "Para el que<br><em>suelda en casa</em>", False),
+    ("601.IE.6200.7", "Soldadora inverter 220 A Salkor", None, 275999, "Para el<br><em>soldador pro</em>", False),
     ("69370216", "Compresor FEMA a correa 3 HP 180 L", None, ("costo", 760091.05), "Para el que<br><em>tiene taller</em>", True),
     ("69372106", "Desmalezadora Stiga SB 520 D 52 cc", None, ("costo", 313101.04), "Para el que<br><em>cuida el jardín</em>", True),
 ]
