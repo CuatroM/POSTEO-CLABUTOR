@@ -1,18 +1,13 @@
-BUSCAR G1910KAR:
-  femacba: 0 links
-  https://clabutor.com.ar: 1 resultados | con stock 1 | con foto 1 | stock+foto 1
-    st: G1910KAR | Amoladora Angular en Kit 750w Gamma | imgs 7
-    - G1910KAR | Amoladora Angular en Kit 750w Gamma | imgs 7 | stock True | 211602
-  OK G1910KAR.jpg | Amoladora Angular en Kit 750w Gamma
-BUSCAR ARC130:
-  femacba: 0 links
-  https://clabutor.com.ar: 1 resultados | con stock 1 | con foto 1 | stock+foto 1
-    st: G3469ARA | Soldadora Inverter ARC130 Gamma | imgs 6
-    - G3469ARA | Soldadora Inverter ARC130 Gamma | imgs 6 | stock True | 451210
-  OK G3469ARA.jpg | Soldadora Inverter ARC130 Gamma
-BUSCAR salkor:
-  femacba: 0 links
-  https://clabutor.com.ar: 1 resultados | con stock 1 | con foto 1 | stock+foto 1
-    st: 601.IE.6200.7 | Soldadora Inverter 220A Salkor | imgs 6
-    - 601.IE.6200.7 | Soldadora Inverter 220A Salkor | imgs 6 | stock True | 376490
-  OK 601.IE.6200.7.jpg | Soldadora Inverter 220A Salkor
+69510207:
+  Drive: 2828 archivos en la carpeta de fotos
+  Drive: candidatos ['69510207.jpg', '69510207_02.jpg', '69510207_03.jpg']
+  Drive: 69510207.jpg
+  OK 69510207.jpg (drive) -> 69510207.jpg [1280 KB]
+69510211:
+  Drive: candidatos ['69510211.jpg']
+  Drive: 69510211.jpg
+  OK 69510211.jpg (drive) -> 69510211.jpg [721 KB]
+69510215:
+  Drive: candidatos ['69510215.jpg']
+  Drive: 69510215.jpg
+  OK 69510215.jpg (drive) -> 69510215.jpg [383 KB]
