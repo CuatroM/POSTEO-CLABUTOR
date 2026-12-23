@@ -30,7 +30,7 @@ NOMBRE = {
     "69365417": "2 reposeras altas de aluminio",
     "69365425": "2 reposeras de aluminio 4 posiciones",
     "69606743": "Conservadora FEMA 57 L",
-    "69606790": "Kit asador FEMA",
+    "69606790": "Kit asador",
 }
 
 # gazebo, reposera, título
