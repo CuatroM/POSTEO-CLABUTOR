@@ -1,13 +1,56 @@
-69510207:
+9950048:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69510207.jpg', '69510207_02.jpg', '69510207_03.jpg']
-  Drive: 69510207.jpg
-  OK 69510207.jpg (drive) -> 69510207.jpg [1280 KB]
-69510211:
-  Drive: candidatos ['69510211.jpg']
-  Drive: 69510211.jpg
-  OK 69510211.jpg (drive) -> 69510211.jpg [721 KB]
-69510215:
-  Drive: candidatos ['69510215.jpg']
-  Drive: 69510215.jpg
-  OK 69510215.jpg (drive) -> 69510215.jpg [383 KB]
+  Drive: no hay foto para 9950048
+  NO ENCONTRADO
+9950050:
+  Drive: no hay foto para 9950050
+  NO ENCONTRADO
+9950052:
+  Drive: no hay foto para 9950052
+  NO ENCONTRADO
+9950054:
+  Drive: no hay foto para 9950054
+  NO ENCONTRADO
+9950056:
+  Drive: no hay foto para 9950056
+  NO ENCONTRADO
+9950058:
+  Drive: no hay foto para 9950058
+  NO ENCONTRADO
+69365405:
+  Drive: no hay foto para 69365405
+  Drive: nombres parecidos: 69365417.jpg, 69365417_1.jpg, 69365417_2.jpg, 69365417_3.jpg, 69365417_4.jpg, 69365417_5.jpg, 69365417_6.jpg, 69365417_7.jpg, 69365417_8.jpg, 69365417_9.jpg, 69365417_medidas.jpeg, 69365425.jpg, 69365425_1.jpg, 69365425_3.jpg, 69365425_4.jpg
+  NO ENCONTRADO
+69365408:
+  Drive: no hay foto para 69365408
+  Drive: nombres parecidos: 69365417.jpg, 69365417_1.jpg, 69365417_2.jpg, 69365417_3.jpg, 69365417_4.jpg, 69365417_5.jpg, 69365417_6.jpg, 69365417_7.jpg, 69365417_8.jpg, 69365417_9.jpg, 69365417_medidas.jpeg, 69365425.jpg, 69365425_1.jpg, 69365425_3.jpg, 69365425_4.jpg
+  NO ENCONTRADO
+69365417:
+  Drive: candidatos ['69365417.jpg', '69365417_1.jpg', '69365417_2.jpg', '69365417_3.jpg', '69365417_4.jpg', '69365417_5.jpg', '69365417_6.jpg', '69365417_7.jpg', '69365417_8.jpg', '69365417_9.jpg', '69365417_medidas.jpeg']
+  Drive: 69365417.jpg
+  OK 69365417.jpg (drive) -> 69365417.jpg [288 KB]
+69365425:
+  Drive: candidatos ['69365425.jpg', '69365425_1.jpg', '69365425_3.jpg', '69365425_4.jpg', '69365425_6.jpg', '69365425_AMBIENTADA.jpg', '69365425_medidas.jpeg']
+  Drive: 69365425.jpg
+  OK 69365425.jpg (drive) -> 69365425.jpg [169 KB]
+69606739:
+  Drive: no hay foto para 69606739
+  Drive: nombres parecidos: 69606789.png, 69606790 (2).png, 69606790 (4).png, 69606790.jpg, 69606790.png, 69606792 (3).png, 69606792(2).png, 69606792.jpg, 69606797.png, 69606799 (5).jpg, 69606799.png
+  NO ENCONTRADO
+69606743:
+  Drive: no hay foto para 69606743
+  Drive: nombres parecidos: 69606789.png, 69606790 (2).png, 69606790 (4).png, 69606790.jpg, 69606790.png, 69606792 (3).png, 69606792(2).png, 69606792.jpg, 69606797.png, 69606799 (5).jpg, 69606799.png
+  NO ENCONTRADO
+69606789:
+  Drive: candidatos ['69606789.png']
+  Drive: 69606789.png
+  OK 69606789.png (drive) -> 69606789.png [2198 KB]
+69606790:
+  Drive: candidatos ['69606790 (2).png', '69606790 (4).png', '69606790.jpg', '69606790.png']
+  Drive: 69606790.jpg
+  OK 69606790.jpg (drive) -> 69606790.jpg [131 KB]
+69606792:
+  Drive: candidatos ['69606792 (3).png', '69606792.jpg']
+  Drive: 69606792.jpg
+  OK 69606792.jpg (drive) -> 69606792.jpg [3414 KB]
+Sin foto: 9950048, 9950050, 9950052, 9950054, 9950056, 9950058, 69365405, 69365408, 69606739, 69606743
