@@ -1,31 +1,13 @@
-BUSCAR conservadora 24:
-  femacba: 1 links
-    F https://www.femacba.com.ar/jardineria/conservadoras | Conservadoras | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR conservadora 57:
-  femacba: 1 links
-    F https://www.femacba.com.ar/jardineria/conservadoras | Conservadoras | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR cauchito:
-  femacba: 0 links
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR emperador:
-  femacba: 0 links
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR gazebo aluminio:
-  femacba: 3 links
-    F https://www.femacba.com.ar/escaleras/de-fibra-de-aluminio-dielectricas | De fibra de aluminio - Diel&eacute;ctricas | img True | sin stock True
-    F https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-verde.html | GAZEBO FEMA 3X3 ACERO GRIS - LONA VERDE | img True | sin stock True
-    F https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html | GAZEBO FEMA 3X3 ACERO GRIS -LONA AZUL + 3 LATERALES | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-BUSCAR gazebo lona:
-  femacba: 2 links
-    F https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-verde.html | GAZEBO FEMA 3X3 ACERO GRIS - LONA VERDE | img True | sin stock True
-    F https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html | GAZEBO FEMA 3X3 ACERO GRIS -LONA AZUL + 3 LATERALES | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
-9950050:
-  og:image -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24718/9950048-99500508026-1.jpg.webp
-  OK 9950050 (internet) -> 9950050.webp [47 KB]
-9950054:
-  og:image -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24719/9950054-1.jpg.webp
-  OK 9950054 (internet) -> 9950054.webp [98 KB]
+    L https://www.femacba.com.ar/jardineria/conservadoras/conservadora-57-lfema.html
+    L https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html
+    L https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-verde-3-laterales.html
+    L https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-aluminio-lona-azul-3-laterales.html
+    L https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-aluminio-lona-verde-3-laterales.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-copacabana-reclinable-verde-primavera.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-copacabana-reclinable-violeta.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-amarilla.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-azul.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-naranja.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-rojo.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-vede-primavera.html
+    L https://www.femacba.com.ar/jardineria/reposeras/reposeras-playa-ipanema-reclinable-violeta.html
