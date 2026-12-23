@@ -1,8 +1,2 @@
-9950050 | https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-verde.html
-9950054 | https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html
-BUSCAR | conservadora 24
-BUSCAR | conservadora 57
-BUSCAR | cauchito
-BUSCAR | emperador
-BUSCAR | gazebo aluminio
-BUSCAR | gazebo lona
+LISTAR | https://www.femacba.com.ar/jardineria/conservadoras
+LISTAR | https://www.femacba.com.ar/jardineria/reposeras

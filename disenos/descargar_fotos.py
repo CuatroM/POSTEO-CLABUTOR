@@ -302,6 +302,15 @@ def main():
     faltan = []
     # Líneas "BUSCAR | término": baja las fotos de los primeros resultados de clabutor.com.ar
     # (sin conocer el SKU), guardadas con su SKU, y deja nombre y SKU en el log.
+    for sku, q in pedido:   # "LISTAR | url": imprime los links .html de productos de esa página (femacba)
+        if sku.upper() == "LISTAR":
+            try:
+                html = requests.get(q.strip(), headers=UA, timeout=40).text
+                for h in sorted(set(re.findall(r'href=["\']([^"\']+\.html)', html))):
+                    print(f"    L {h}")
+            except Exception as ex:  # noqa: BLE001
+                print(f"  LISTAR error {ex}")
+    pedido = [(sku, q) for sku, q in pedido if sku.upper() != "LISTAR"]
     busquedas = [q for sku, q in pedido if sku.upper() == "BUSCAR"]
     pedido = [(sku, q) for sku, q in pedido if sku.upper() != "BUSCAR"]
     for termino in busquedas:
