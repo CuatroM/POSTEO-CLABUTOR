@@ -1,9 +1,12 @@
-BUSCAR tanque combustible:
-  femacba: 6 links
-    F https://www.femacba.com.ar/energia-renovable/termotanques-solares | Termotanques solares | img True | sin stock True
-    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/accesorios | Accesorios | img True | sin stock True
-    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-12-24-volts-p-combustible | Electrobombas 12/24 volts p/combustible | img True | sin stock True
-    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-220-volts-p-combustible | Electrobombas 220 volts p/combustible | img True | sin stock True
-    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-cuenta-litros | Electrobombas cuenta litros | img True | sin stock True
-    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero | Tanques surtidores y bidones de acero | img True | sin stock True
-  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/bidon-acero-10-litros-vertical-c-5.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/bidon-acero-20-litros-horizontal-c-pico-plasc-3.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/bidon-acero-20-litros-vertical-incluye-pico.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/bidon-plastico-c-pico-20-ltverde-antiventeo-antiest-antigoteo-cj6.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-comb-200lt-c-kit-surt-filcomp-p-diesel-uso-continuo.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-100lt-c-kit-surtidor-completo-uso-continuo.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-200lt-c-kit-surtcompleto-p-nafta.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-400lt-c-kit-surtidor-c-filto-completo.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-400lt-c-kit-surtidor-completo.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-550lt-c-kit-surtidor-completo.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-550lt-c-kit-surtidor-filtro-compl.html
+    L https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero/tanque-combustible-900lt-c-kit-surtidor-completo.html
