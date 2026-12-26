@@ -1,17 +1,9 @@
-69320100:
-  Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69320100.jpg']
-  Drive: 69320100.jpg
-  OK 69320100.jpg (drive) -> 69320100.jpg [691 KB]
-69320950:
-  Drive: no hay foto para 69320950
-  NO ENCONTRADO
-69320600-EF:
-  Drive: candidatos ['69320600-NF.jpeg']
-  Drive: 69320600-NF.jpeg
-  OK 69320600-NF.jpeg (drive) -> 69320600-EF.jpeg [144 KB]
-69320600:
-  Drive: candidatos ['69320600-NF.jpeg']
-  Drive: 69320600-NF.jpeg
-  OK 69320600-NF.jpeg (drive) -> 69320600.jpeg [144 KB]
-Sin foto: 69320950
+BUSCAR tanque combustible:
+  femacba: 6 links
+    F https://www.femacba.com.ar/energia-renovable/termotanques-solares | Termotanques solares | img True | sin stock True
+    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/accesorios | Accesorios | img True | sin stock True
+    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-12-24-volts-p-combustible | Electrobombas 12/24 volts p/combustible | img True | sin stock True
+    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-220-volts-p-combustible | Electrobombas 220 volts p/combustible | img True | sin stock True
+    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/electrobombas-cuenta-litros | Electrobombas cuenta litros | img True | sin stock True
+    F https://www.femacba.com.ar/equipos-y-accesorios-para-combustible/tanques-surtidores-y-bidones-de-acero | Tanques surtidores y bidones de acero | img True | sin stock True
+  https://clabutor.com.ar: 0 resultados | con stock 0 | con foto 0 | stock+foto 0
