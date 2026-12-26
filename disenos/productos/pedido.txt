@@ -1,10 +1,5 @@
-69503240 | drive
-69503892 | drive
-69504157 | drive
-69503430 | drive
-69381380 | drive
-69420910 | drive
-69435610 | drive
-69419724 | drive
-69354748 | drive
-69354736 | drive
+69504157 | https://www.femacba.com.ar/automotriz/herramientas-taller/prensa-hidraulica-10tt-2-col-abertura-900mm-min-145mm.html
+69420914 | drive
+69420780 | drive
+69420760 | drive
+69419722 | drive
