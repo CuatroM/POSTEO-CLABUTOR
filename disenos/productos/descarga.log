@@ -1,20 +1,17 @@
-69504157:
-  og:image -> https://www.femacba.com.ar/mods/html/fil/Model/Product/21663/69504157-1.png.webp
-  OK 69504157 (internet) -> 69504157.webp [94 KB]
-69420914:
+69320100:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: no hay foto para 69420914
-  Drive: nombres parecidos: 69420923.jpg
+  Drive: candidatos ['69320100.jpg']
+  Drive: 69320100.jpg
+  OK 69320100.jpg (drive) -> 69320100.jpg [691 KB]
+69320950:
+  Drive: no hay foto para 69320950
   NO ENCONTRADO
-69420780:
-  Drive: candidatos ['69420780.jpg', '69420780_02.jpg']
-  Drive: 69420780.jpg
-  OK 69420780.jpg (drive) -> 69420780.jpg [328 KB]
-69420760:
-  Drive: candidatos ['69420760.jpg', '69420760_02.jpg']
-  Drive: 69420760.jpg
-  OK 69420760.jpg (drive) -> 69420760.jpg [517 KB]
-69419722:
-  Drive: no hay foto para 69419722
-  NO ENCONTRADO
-Sin foto: 69420914, 69419722
+69320600-EF:
+  Drive: candidatos ['69320600-NF.jpeg']
+  Drive: 69320600-NF.jpeg
+  OK 69320600-NF.jpeg (drive) -> 69320600-EF.jpeg [144 KB]
+69320600:
+  Drive: candidatos ['69320600-NF.jpeg']
+  Drive: 69320600-NF.jpeg
+  OK 69320600-NF.jpeg (drive) -> 69320600.jpeg [144 KB]
+Sin foto: 69320950
